@@ -25,13 +25,14 @@ TFG-ML-multicriterio-incendios-paraguay/
 
 │                           # de focos de calor VIIRS y variables geoespaciales
 
+├── EDAOFV2.pdf             # Informe del Análisis Exploratorio de Datos (EDA) con visualizaciones
+
 │
 
 ├── DatasetOF.ipynb         # Construcción e integración del dataset final
 
 │                           # a partir de las fuentes geoespaciales extraídas
 
-│
 
 ├── EDAOFV2.ipynb           # Análisis Exploratorio de Datos (EDA): estadísticas
 
@@ -39,7 +40,7 @@ TFG-ML-multicriterio-incendios-paraguay/
 
 │                           # análisis univariante y multivariante
 
-│
+├── main-codigo-en-pdf.pdf  # Ipynb completo en formato PDF
 
 ├── main.ipynb              # Pipeline completo de modelización:
 
